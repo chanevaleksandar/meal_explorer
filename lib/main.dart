@@ -1,7 +1,19 @@
 import 'package:flutter/material.dart';
-import 'screens/home_screen.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'package:firebase_messaging/firebase_messaging.dart';
 
-void main() {
+import 'screens/home_screen.dart';
+import 'services/notification_service.dart'; // тука ти е FcmService + firebaseMessagingBackgroundHandler
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+
+  await Firebase.initializeApp();
+
+  FirebaseMessaging.onBackgroundMessage(firebaseMessagingBackgroundHandler);
+
+  await FcmService.init();
+
   runApp(const RecipesApp());
 }
 
@@ -20,15 +32,6 @@ class RecipesApp extends StatelessWidget {
         ),
         scaffoldBackgroundColor: const Color(0xFFF4F6FA),
         useMaterial3: true,
-        appBarTheme: const AppBarTheme(
-          centerTitle: true,
-          elevation: 0,
-          titleTextStyle: TextStyle(
-            fontSize: 20,
-            fontWeight: FontWeight.w600,
-            color: Colors.white,
-          ),
-        ),
       ),
       home: const HomeScreen(),
     );

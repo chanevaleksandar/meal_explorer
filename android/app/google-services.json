@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "857815166516",
+    "project_id": "meal-explorer",
+    "storage_bucket": "meal-explorer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:857815166516:android:c3255c66eb4b37dc35a461",
+        "android_client_info": {
+          "package_name": "com.example.lab2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsDqlA_SIchuf9piN8ZtEP6icmW3UVJkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:857815166516:android:d4c8051591b6d45635a461",
+        "android_client_info": {
+          "package_name": "com.example.meal_explorer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsDqlA_SIchuf9piN8ZtEP6icmW3UVJkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

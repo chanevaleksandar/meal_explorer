@@ -97,7 +97,7 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
                     ),
                   const SizedBox(height: 16),
 
-                  // INGREDIENTS
+
                   const Text(
                     'Ingredients',
                     style: TextStyle(
@@ -123,7 +123,7 @@ class _RecipeDetailScreenState extends State<RecipeDetailScreen> {
                   ),
                   const SizedBox(height: 20),
 
-                  // INSTRUCTIONS
+
                   const Text(
                     'Instructions',
                     style: TextStyle(

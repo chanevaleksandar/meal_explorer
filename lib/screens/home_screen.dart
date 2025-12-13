@@ -4,6 +4,7 @@ import '../models/meal.dart';
 import '../services/api_service.dart';
 import '../widgets/category_tile.dart';
 import 'category_meals_screen.dart';
+import 'favorites_screen.dart';
 import 'recipe_detail_screen.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -68,13 +69,27 @@ class _HomeScreenState extends State<HomeScreen> {
     }
   }
 
+  void _openFavorites() {
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => const FavoritesScreen()),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
+    final color = Theme.of(context).colorScheme;
+
     return Scaffold(
       appBar: AppBar(
         title: const Text('Recipe Explorer'),
-        backgroundColor: Theme.of(context).colorScheme.primary,
+        backgroundColor: color.primary,
         actions: [
+          IconButton(
+            onPressed: _openFavorites,
+            icon: const Icon(Icons.favorite),
+            tooltip: 'Favorites',
+          ),
           IconButton(
             onPressed: _openRandomRecipe,
             icon: const Icon(Icons.casino),
